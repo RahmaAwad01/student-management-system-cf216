@@ -1,7 +1,7 @@
 STUDENT MANAGEMENT SYSTEM Data Structures (CF216) Project
 
-TEAM MEMBERS 1. Rahma Mohamed Awad - 24030045 2. Lujain Elsayed
-Abdelmonem Bayoumi - 25030168
+TEAM MEMBERS 1. Rahma Mohamed Awad - 24030045 
+2. Lujain Elsayed Abdelmonem Bayoumi - 25030168
 
 PROJECT DESCRIPTION A simple console-based Student Management System
 written in C++. The program allows the user to add, display, search,
